@@ -11,11 +11,11 @@ A screenshot-backed **TryHackMe Windows DFIR walkthrough** documenting the inves
 - `docs/index.md` — full first-person walkthrough with 25 embedded screenshots.
 - `docs/answer-key.md` — separate page with the ten room answers and corrected incident timeline.
 - `docs/stylesheets/extra.css` — DFIR Field Notes styling.
-- `silverline-images.tar.gz` — companion archive containing the 25 optimized WebP screenshots, uploaded separately.
+- `silverline-images-800.tar.gz` — companion archive containing the 25 optimized WebP screenshots, uploaded separately.
 
 ## One-time screenshot upload
 
-The screenshot archive is supplied as a companion file with this project. In the repository root, choose **Add file → Upload files**, upload `silverline-images.tar.gz`, and commit it to `master`.
+The screenshot archive is supplied as a companion file with this project. In the repository root, choose **Add file → Upload files**, upload `silverline-images-800.tar.gz`, and commit it to `master`.
 
 The Pages workflow restores the images into `docs/assets/images/` before building the site. It deliberately fails with a clear message until the archive is present; it will not publish a page with broken screenshot links.
 
