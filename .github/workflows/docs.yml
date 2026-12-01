@@ -25,17 +25,15 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/configure-pages@v6
-        with:
-          enablement: true
       - name: Restore screenshots
         shell: bash
         run: |
-          if [ ! -f silverline-images.tar.gz ]; then
-            echo "::error::Missing silverline-images.tar.gz. Upload the supplied screenshot archive to the repository root, then rerun this workflow."
+          if [ ! -f silverline-images-800.tar.gz ]; then
+            echo "::error::Missing silverline-images-800.tar.gz. Upload the supplied screenshot archive to the repository root, then rerun this workflow."
             exit 1
           fi
           mkdir -p docs/assets/images
-          tar -xzf silverline-images.tar.gz -C docs/assets/images
+          tar -xzf silverline-images-800.tar.gz -C docs/assets/images
           count=$(find docs/assets/images -maxdepth 1 -type f -name '*.webp' | wc -l)
           echo "Restored $count WebP screenshots."
           test "$count" -eq 25
