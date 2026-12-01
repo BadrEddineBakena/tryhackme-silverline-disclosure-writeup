@@ -10,7 +10,7 @@ A screenshot-backed **TryHackMe Windows DFIR walkthrough** documenting the inves
 
 - [`docs/index.md`](docs/index.md) — full first-person walkthrough with 25 embedded screenshots.
 - [`docs/answer-key.md`](docs/answer-key.md) — separate page with the ten room answers and corrected incident timeline.
-- [`docs/assets/images/`](docs/assets/images/) — optimized WebP versions of the 23 investigation screenshots and two rabbit-hole screenshots. The Q10 screenshot is redacted.
+- [`docs/assets/images/`](docs/assets/images/) — optimized WebP versions of the 23 investigation screenshots
 
 ## Preview locally
 
