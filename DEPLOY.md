@@ -5,7 +5,7 @@ Intended website: https://badreddinebakena.github.io/tryhackme-silverline-disclo
 
 ## 1. Upload the screenshot archive
 
-Download the companion `silverline-images.tar.gz` file. In the repository root, choose **Add file → Upload files**, upload that archive, and commit it to `master`.
+Download the companion `silverline-images-800.tar.gz` file. In the repository root, choose **Add file → Upload files**, upload that archive, and commit it to `master`.
 
 The Pages workflow checks for exactly 25 `.webp` screenshots, extracts them to `docs/assets/images/`, then builds the site. It exits with a clear error if the archive is missing, rather than publishing broken image references.
 
