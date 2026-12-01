@@ -3,11 +3,21 @@
 Repository: https://github.com/BadrEddineBakena/tryhackme-silverline-disclosure-writeup  
 Intended website: https://badreddinebakena.github.io/tryhackme-silverline-disclosure-writeup/
 
-## One-time Pages setting
+## 1. Upload the screenshot archive
 
-Open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. The workflow in `.github/workflows/docs.yml` builds the Zensical site and deploys it to GitHub Pages on pushes to `master` or `main`.
+Download the companion `silverline-images.tar.gz` file. In the repository root, choose **Add file → Upload files**, upload that archive, and commit it to `master`.
 
-The screenshots are stored as a compressed payload under `assets/images-payload/`. The workflow reconstructs the image files under `docs/assets/images/` before running the site build. This keeps the repository compact while preserving the full-resolution evidence images used by the article.
+The Pages workflow checks for exactly 25 `.webp` screenshots, extracts them to `docs/assets/images/`, then builds the site. It exits with a clear error if the archive is missing, rather than publishing broken image references.
+
+## 2. Enable GitHub Pages
+
+Open **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**. This is a one-time setting.
+
+## 3. Verify deployment
+
+Open the **Actions** tab. A successful `Documentation` workflow should build and deploy the Zensical site. The website URL is:
+
+https://badreddinebakena.github.io/tryhackme-silverline-disclosure-writeup/
 
 ## Local preview
 
@@ -15,26 +25,26 @@ Requires Python 3 and pip:
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
+source .venv/bin/activate        # Windows: .venv\\Scripts\\activate
 pip install zensical
 zensical serve
 ```
 
-Open `http://127.0.0.1:8000`. To test a production build, run `zensical build --clean`.
+Open `http://127.0.0.1:8000`. For a production build, run `zensical build --clean`.
 
 ## Updating the write-up
 
 - Edit the main article in `docs/index.md`.
 - Edit the spoiler page in `docs/answer-key.md`.
-- Add screenshots to the image payload or update the asset restoration step.
+- Replace or add screenshot files in the archive and upload the updated archive.
 - Commit and push to `master`; GitHub Actions rebuilds and redeploys the site.
 
 ## Medium cross-post
 
-Keep GitHub Pages as the canonical, maintained version. Once the site is live, Medium's **Import a story** feature can import the Pages URL. Review the imported images and canonical link before publishing.
+Keep GitHub Pages as the canonical version. Once it is live, Medium's **Import a story** feature can import the Pages URL. Review the imported images and canonical link before publishing.
 
 ## Publication checks
 
-- The Q10 screenshot is the redacted version; the unredacted original is not included.
-- The Jump List's August 1, 2026 target timestamp is not presented as a user-access event.
+- Q10 uses the redacted screenshot; the unredacted original is excluded.
+- The Jump List's August 1, 2026 target timestamp is not presented as an event time.
 - The Recent Items cleanup time is sourced from the USN Journal deletion burst.
