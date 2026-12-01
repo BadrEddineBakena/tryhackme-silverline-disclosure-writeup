@@ -8,9 +8,20 @@ A screenshot-backed **TryHackMe Windows DFIR walkthrough** documenting the inves
 
 ## Contents
 
-- [`docs/index.md`](docs/index.md) — full first-person walkthrough with 25 embedded screenshots.
-- [`docs/answer-key.md`](docs/answer-key.md) — separate page with the ten room answers and corrected incident timeline.
-- [`docs/assets/images/`](docs/assets/images/) — optimized WebP versions of the 23 investigation screenshots
+- `docs/index.md` — full first-person walkthrough with 25 embedded screenshots.
+- `docs/answer-key.md` — separate page with the ten room answers and corrected incident timeline.
+- `docs/assets/images/` — restored by the Pages workflow from `silverline-images.tar.gz`.
+- `docs/stylesheets/extra.css` — DFIR Field Notes styling.
+
+## One-time screenshot upload
+
+The screenshot archive is supplied separately because the GitHub connection's file-writing interface accepts text files but not local binary files.
+
+1. Download [silverline-images.tar.gz](https://github.com/BadrEddineBakena/tryhackme-silverline-disclosure-writeup) from the companion download supplied with this project.
+2. Open this repository, choose **Add file → Upload files**, and upload `silverline-images.tar.gz` to the repository root.
+3. Commit the upload to `master`. The Pages workflow restores the 25 WebP screenshots and builds the site.
+
+The deployment workflow deliberately fails with a clear message until the archive is present; it will not publish a page with broken screenshot links.
 
 ## Preview locally
 
@@ -22,7 +33,3 @@ zensical serve
 ```
 
 Open `http://127.0.0.1:8000`. Run `zensical build --clean` to build the static site into `site/`.
-
-## Publishing
-
-The GitHub Actions workflow in `.github/workflows/docs.yml` builds and deploys the site to GitHub Pages on pushes to `master` or `main`. Configure **Settings → Pages → Build and deployment → Source → GitHub Actions** once in the repository. See [`DEPLOY.md`](DEPLOY.md) for details.
