@@ -1,0 +1,30 @@
+[project]
+site_name = "The Silverline Disclosure"
+site_description = "A screenshot-backed TryHackMe Windows DFIR walkthrough covering ShellBags, Jump Lists, Chrome artifacts, registry analysis, the USN Journal, and deleted-file recovery."
+site_author = "Badr Eddine BAKENA"
+repo_url = "https://github.com/BadrEddineBakena/tryhackme-silverline-disclosure-writeup"
+site_url = "https://badreddinebakena.github.io/tryhackme-silverline-disclosure-writeup/"
+docs_dir = "docs"
+site_dir = "site"
+extra_css = ["stylesheets/extra.css"]
+nav = [
+  { "Walkthrough" = "index.md" },
+  { "Answer key (spoilers)" = "answer-key.md" },
+]
+
+[project.theme]
+features = ["navigation.sections", "navigation.path", "search.highlight", "content.code.copy"]
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "blue grey"
+accent = "teal"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "blue grey"
+accent = "teal"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
