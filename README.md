@@ -19,17 +19,6 @@ The screenshot archive is supplied as a companion file with this project. In the
 
 The Pages workflow restores the images into `docs/assets/images/` before building the site. It deliberately fails with a clear message until the archive is present; it will not publish a page with broken screenshot links.
 
-## Preview locally
-
-```bash
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\\Scripts\\activate
-pip install zensical
-zensical serve
-```
-
-Open `http://127.0.0.1:8000`. Run `zensical build --clean` to build the static site into `site/`.
-
 ## Publishing
 
 Configure **Settings → Pages → Build and deployment → Source → GitHub Actions** once. The workflow deploys the site on pushes to `master` or `main`. See [DEPLOY.md](DEPLOY.md).
