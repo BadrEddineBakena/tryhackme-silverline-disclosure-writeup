@@ -35,3 +35,15 @@ Keep GitHub Pages as the canonical version. Once it is live, Medium's **Import a
 - Q10 uses the original, unredacted evidence screenshot.
 - The Jump List's August 1, 2026 target timestamp is not presented as an event time.
 - The Recent Items cleanup time is sourced from the USN Journal deletion burst.
+
+## Search engine indexing
+
+Zensical generates `sitemap.xml` because `site_url` is configured. The site also publishes `robots.txt`, which points crawlers to that sitemap. Once the deployment is live:
+
+1. Add the exact URL-prefix property in [Google Search Console](https://search.google.com/search-console): `https://badreddinebakena.github.io/tryhackme-silverline-disclosure-writeup/`.
+2. Choose HTML file verification, download the unique file from Google, add it to the `docs/` directory at the same level as `index.md`, commit, and wait for Pages to deploy. Then click Verify in Search Console. Keep the file in the site afterwards.
+3. In URL Inspection, inspect the walkthrough URL and use Request indexing if the live test is eligible.
+4. In Sitemaps, submit `sitemap.xml`.
+5. Import the verified property into Bing Webmaster Tools.
+
+A sitemap and indexing request help discovery but do not guarantee inclusion or ranking. See [Google's recrawl guidance](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl) and [SEO.md](SEO.md).

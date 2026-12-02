@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://badreddinebakena.github.io/tryhackme-silverline-disclosure-writeup/sitemap.xml

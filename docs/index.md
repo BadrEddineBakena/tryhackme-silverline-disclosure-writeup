@@ -1,3 +1,8 @@
+---
+title: "TryHackMe: The Silverline Disclosure | Windows DFIR Write-up"
+description: "TryHackMe Windows DFIR write-up tracing suspected insider data theft with ShellBags, Jump Lists, Chrome artifacts, registry evidence and the NTFS USN Journal."
+---
+
 # TryHackMe — The Silverline Disclosure: Catching an Insider With Windows Artifacts
 
 **A TryHackMe write-up by Badr Eddine BAKENA** · THM: `Pedr0X` · Windows DFIR · Premium room · approximately 60 minutes

@@ -1,3 +1,8 @@
+---
+title: "The Silverline Disclosure: Answers & Incident Timeline | TryHackMe"
+description: "Verified answers and a source-attributed UTC timeline for the TryHackMe Silverline Disclosure Windows forensics investigation."
+---
+
 # Answer key — The Silverline Disclosure
 
 !!! warning "Spoilers"

@@ -1,6 +1,6 @@
 [project]
 site_name = "The Silverline Disclosure"
-site_description = "A screenshot-backed TryHackMe Windows DFIR walkthrough covering ShellBags, Jump Lists, Chrome artifacts, registry analysis, the USN Journal, and deleted-file recovery."
+site_description = "TryHackMe The Silverline Disclosure write-up: a Windows DFIR investigation tracing suspected insider data theft with ShellBags, Jump Lists, Chrome artifacts, registry evidence, the USN Journal, and deleted-file recovery."
 site_author = "Badr Eddine BAKENA"
 repo_url = "https://github.com/BadrEddineBakena/tryhackme-silverline-disclosure-writeup"
 site_url = "https://badreddinebakena.github.io/tryhackme-silverline-disclosure-writeup/"
