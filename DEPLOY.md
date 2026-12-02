@@ -19,19 +19,6 @@ Open the **Actions** tab. A successful `Documentation` workflow should build and
 
 https://badreddinebakena.github.io/tryhackme-silverline-disclosure-writeup/
 
-## Local preview
-
-Requires Python 3 and pip:
-
-```bash
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\\Scripts\\activate
-pip install zensical
-zensical serve
-```
-
-Open `http://127.0.0.1:8000`. For a production build, run `zensical build --clean`.
-
 ## Updating the write-up
 
 - Edit the main article in `docs/index.md`.
@@ -45,6 +32,6 @@ Keep GitHub Pages as the canonical version. Once it is live, Medium's **Import a
 
 ## Publication checks
 
-- Q10 uses the redacted screenshot; the unredacted original is excluded.
+- Q10 uses the original, unredacted evidence screenshot.
 - The Jump List's August 1, 2026 target timestamp is not presented as an event time.
 - The Recent Items cleanup time is sourced from the USN Journal deletion burst.
