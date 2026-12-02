@@ -351,9 +351,9 @@ I extracted `recovered.7z` with 7-Zip. It contained three business documents:
 
 I started with the pricing spreadsheet, but it contained line items rather than the competitor detail asked for by the room. The cost proposal was more useful. Its **Competitive Positioning** section identifies the primary competitor on the Talon program.
 
-The public screenshot below has the competitor's name redacted. The answer itself is kept on the separate answer-key page.
+The recovered document's Competitive Positioning section is visible below. I kept the complete evidence image so readers can inspect the finding in context.
 
-![Redacted Competitive Positioning section](assets/images/23-q10-cost-proposal-redacted.webp)
+![Competitive Positioning section from the recovered cost proposal](assets/images/23-q10-cost-proposal.webp)
 
 *The recovered draft is marked Company Confidential — Proprietary and Not for external distribution.*
 
